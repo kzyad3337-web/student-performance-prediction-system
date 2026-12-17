@@ -1,0 +1,17 @@
+.venv/
+node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+artifacts/*.joblib
+artifacts/*.tmp
+dataset/*
+!dataset/.gitkeep
+coverage/
+.pytest_cache/
+
+work/
+frontend/.npm-cache/

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Student Performance Prediction System architecture</title>
+  <desc id="desc">The React user interface sends JSON requests to FastAPI, which reads and writes MongoDB records and calls a scikit-learn pipeline for training and inference.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#536a9b"/></marker><style>
+    .box{fill:#fff;stroke:#d9e1ef;stroke-width:2;rx:16}.db{fill:#f2f6ff;stroke:#98ade7;stroke-width:2}.group{fill:#f8faff;stroke:#e2e8f3;stroke-width:2;rx:22}.text{font-family:Arial,sans-serif;fill:#25344b}.title{font-size:20px;font-weight:700}.sub{font-size:14px;fill:#65758e}.small{font-size:13px;fill:#586980}.line{stroke:#536a9b;stroke-width:2;fill:none;marker-end:url(#arrow)}.dash{stroke-dasharray:6 5}
+  </style></defs>
+  <rect width="1200" height="620" fill="#f6f8fc"/>
+  <text class="text" x="54" y="54" font-size="26" font-weight="700">Student Performance Prediction System</text>
+  <text class="sub" x="54" y="82">Local single-machine deployment · one-way dataset import, two-way database/model flow</text>
+  <rect class="group" x="50" y="125" width="1100" height="420"/>
+  <rect class="box" x="92" y="278" width="185" height="95"/>
+  <text class="text title" x="184" y="313" text-anchor="middle">React UI</text>
+  <text class="sub" x="184" y="340" text-anchor="middle">Recharts · browser</text>
+  <rect class="box" x="375" y="278" width="190" height="95"/>
+  <text class="text title" x="470" y="313" text-anchor="middle">FastAPI</text>
+  <text class="sub" x="470" y="340" text-anchor="middle">JSON REST endpoints</text>
+  <rect class="db" x="675" y="170" width="205" height="86" rx="16"/>
+  <text class="text title" x="777" y="204" text-anchor="middle">students</text>
+  <text class="sub" x="777" y="230" text-anchor="middle">source + manual rows</text>
+  <rect class="box" x="675" y="294" width="205" height="95"/>
+  <text class="text title" x="777" y="328" text-anchor="middle">ML pipeline</text>
+  <text class="sub" x="777" y="355" text-anchor="middle">Pandas + scikit-learn</text>
+  <rect class="db" x="965" y="170" width="150" height="86" rx="16"/>
+  <text class="text title" x="1040" y="204" text-anchor="middle">predictions</text>
+  <text class="sub" x="1040" y="230" text-anchor="middle">saved results</text>
+  <rect class="db" x="965" y="294" width="150" height="86" rx="16"/>
+  <text class="text title" x="1040" y="328" text-anchor="middle">model_metrics</text>
+  <text class="sub" x="1040" y="353" text-anchor="middle">measured runs</text>
+  <rect class="box" x="675" y="436" width="205" height="74"/>
+  <text class="text title" x="777" y="466" text-anchor="middle">Saved model</text>
+  <text class="sub" x="777" y="489" text-anchor="middle">joblib volume</text>
+  <rect class="box" x="92" y="152" width="185" height="76"/>
+  <text class="text title" x="184" y="183" text-anchor="middle">UCI dataset</text>
+  <text class="sub" x="184" y="207" text-anchor="middle">official ZIP · 2 courses</text>
+  <rect class="box" x="375" y="152" width="190" height="76"/>
+  <text class="text title" x="470" y="183" text-anchor="middle">Seed importer</text>
+  <text class="sub" x="470" y="207" text-anchor="middle">normalize + upsert</text>
+  <path class="line" d="M277 325 H370"/><text class="small" x="323" y="313" text-anchor="middle">JSON</text>
+  <path class="line" d="M470 273 V235"/><text class="small" x="493" y="257">seed</text>
+  <path class="line" d="M565 294 C610 294 617 217 670 217"/><text class="small" x="598" y="242">read labeled rows</text>
+  <path class="line" d="M675 330 H570"/><text class="small" x="621" y="318" text-anchor="middle">features</text>
+  <path class="line" d="M565 348 C615 348 615 342 670 342"/><text class="small" x="615" y="368" text-anchor="middle">predict</text>
+  <path class="line" d="M880 320 C920 320 921 213 960 213"/><text class="small" x="916" y="262">save result</text>
+  <path class="line" d="M880 350 H960"/><text class="small" x="920" y="374" text-anchor="middle">save scores</text>
+  <path class="line" d="M777 393 V431"/><text class="small" x="790" y="419">load / save</text>
+  <path class="line dash" d="M965 248 C900 260 894 277 882 294"/>
+  <text class="small" x="980" y="426">MongoDB returns JSON to React</text>
+  <path class="line dash" d="M965 412 C870 412 760 400 564 360"/>
+  <text class="small" x="91" y="590">Training source: MongoDB query · UI/API: HTTP JSON · MongoDB protocol: driver connection</text>
+</svg>

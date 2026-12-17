@@ -1,0 +1,11 @@
+{
+  "student_id": "UCI-MAT-0001",
+  "student_code": "UCI-MAT-0001",
+  "course": "Math",
+  "model_name": "Random Forest",
+  "pass_probability": 0.16659115740703703,
+  "classification": "at_risk",
+  "threshold": 10,
+  "created_at": "2026-12-14T09:14:38.640926+03:00",
+  "id": "42003afa83ca48e4aac5766f9ccc7051"
+}

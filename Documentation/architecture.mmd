@@ -1,0 +1,14 @@
+flowchart LR
+  U[Academic analyst] -->|Browser UI| R[React and Recharts]
+  R -->|JSON REST over HTTP locally| A[FastAPI]
+  A -->|MongoDB driver| S[(students)]
+  Q[Official UCI ZIP] -->|one-time import, decode in memory| I[Seed script]
+  I -->|idempotent insert/upsert| S
+  S -->|labeled document query| P[Pandas preprocessing]
+  P --> M[Scikit-learn pipelines]
+  M -->|scores, saved pipeline| A
+  A -->|save measured run| E[(model_metrics)]
+  A -->|insert inference result| H[(predictions)]
+  A -->|JSON results and metrics| R
+  M -->|joblib artifact| F[(Model volume)]
+

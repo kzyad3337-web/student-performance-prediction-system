@@ -1,0 +1,117 @@
+{
+  "checks": [
+    {
+      "check": "FastAPI-to-MongoDB health",
+      "status": "PASS",
+      "detail": "{\"status\":\"ok\",\"database\":\"connected\"}"
+    },
+    {
+      "check": "Real UCI data loaded from MongoDB",
+      "status": "PASS",
+      "detail": "students=1044, labeled=1044"
+    },
+    {
+      "check": "Train/compare on database query",
+      "status": "PASS",
+      "detail": "{\"winner\":{\"model_name\":\"Random Forest\",\"path\":\"artifacts\\\\student_risk.joblib\",\"train_rows\":835,\"test_rows\":209},\"metrics\":[{\"model_name\":\"Logistic Regression\",\"accuracy\":0.8995215311004785,\"precision\":0.9551282051282052,\"recall\":0.9141104294478528,\"f1_score\":0.9341692789968652,\"train_rows\":835,\"test_rows\":209,\"test_size\":0.2,\"threshold\":10,\"evaluated_at\":\"2026-12-14T06:12:13.203653+00:00\"},{\"model_name\":\"Random Forest\",\"accuracy\":0.8995215311004785,\"precision\":0.9329268292682927,\"recall\":0.9386503067484663,\"f1_score\":0.9357798165137615,\"train_rows\":835,\"test_rows\":209,\"test_size\":0.2,\"threshold\":10,\"evaluated_at\":\"2026-12-14T06:12:13.910577+00:00\"}]}"
+    },
+    {
+      "check": "Both classifiers evaluated",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Held-out test metrics present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Winner model artifact saved",
+      "status": "PASS",
+      "detail": "artifacts\\student_risk.joblib"
+    },
+    {
+      "check": "Create student",
+      "status": "PASS",
+      "detail": "{\"id\":\"ddb519ac531b41d29fda16802e2691a4\",\"student_code\":\"VERIFY-18be57a412\",\"course\":\"Math\",\"school\":\"GP\",\"sex\":\"F\",\"age\":17,\"address\":\"U\",\"famsize\":\"GT3\",\"pstatus\":\"T\",\"medu\":2,\"fedu\":2,\"mjob\":\"other\",\"fjob\":\"other\",\"reason\":\"course\",\"guardian\":\"mother\",\"traveltime\":1,\"studytime\":3,\"failures\":0,\"schoolsup\":false,\"famsup\":true,\"paid\":false,\"activities\":false,\"nursery\":true,\"higher\":true,\"internet\":true,\"romantic\":false,\"famrel\":4,\"freetime\":3,\"goout\":3,\"dalc\":1,\"walc\":1,\"health\":3,\"absences\":1,\"g1\":12,\"g2\":13,\"source\":\"manual\",\"created_at\":\"2026-12-14T06:12:14.037201+00:00\",\"updated_at\":\"2026-12-14T06:12:14.037201+00:00\"}"
+    },
+    {
+      "check": "Predict student outcome",
+      "status": "PASS",
+      "detail": "{\"student_id\":\"ddb519ac531b41d29fda16802e2691a4\",\"student_code\":\"VERIFY-18be57a412\",\"course\":\"Math\",\"model_name\":\"Random Forest\",\"pass_probability\":0.9970794078061912,\"classification\":\"pass\",\"threshold\":10,\"created_at\":\"2026-12-14T06:12:14.242398+00:00\",\"id\":\"5f969fafcafc4b1285798c373b0d647d\"}"
+    },
+    {
+      "check": "Save prediction to MongoDB",
+      "status": "PASS",
+      "detail": "{\"student_id\": \"ddb519ac531b41d29fda16802e2691a4\", \"student_code\": \"VERIFY-18be57a412\", \"course\": \"Math\", \"model_name\": \"Random Forest\", \"pass_probability\": 0.9970794078061912, \"classification\": \"pass\", \"threshold\": 10, \"created_at\": \"2026-12-14T06:12:14.242398+00:00\", \"id\": \"5f969fafcafc4b1285798c373b0d647d\"}"
+    },
+    {
+      "check": "Return pass probability without a fabricated numeric grade",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Prediction returned in history",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Update student",
+      "status": "PASS",
+      "detail": "{\"id\":\"ddb519ac531b41d29fda16802e2691a4\",\"student_code\":\"VERIFY-18be57a412\",\"course\":\"Math\",\"school\":\"GP\",\"sex\":\"F\",\"age\":18,\"address\":\"U\",\"famsize\":\"GT3\",\"pstatus\":\"T\",\"medu\":2,\"fedu\":2,\"mjob\":\"other\",\"fjob\":\"other\",\"reason\":\"course\",\"guardian\":\"mother\",\"traveltime\":1,\"studytime\":3,\"failures\":0,\"schoolsup\":false,\"famsup\":true,\"paid\":false,\"activities\":false,\"nursery\":true,\"higher\":true,\"internet\":true,\"romantic\":false,\"famrel\":4,\"freetime\":3,\"goout\":3,\"dalc\":1,\"walc\":1,\"health\":3,\"absences\":1,\"g1\":12,\"g2\":13,\"source\":\"manual\",\"created_at\":\"2026-12-14T06:12:14.037000\",\"updated_at\":\"2026-12-14T06:12:14.249000\"}"
+    },
+    {
+      "check": "Analytics endpoint",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Model metrics saved to MongoDB",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Delete temporary verification student",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Prediction history retained after student deletion",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "count": 16,
+  "model_metrics": [
+    {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.8995215311004785,
+      "precision": 0.9551282051282052,
+      "recall": 0.9141104294478528,
+      "f1_score": 0.9341692789968652,
+      "train_rows": 835,
+      "test_rows": 209,
+      "test_size": 0.2,
+      "threshold": 10,
+      "evaluated_at": "2026-12-14T06:12:13.203653+00:00"
+    },
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.8995215311004785,
+      "precision": 0.9329268292682927,
+      "recall": 0.9386503067484663,
+      "f1_score": 0.9357798165137615,
+      "train_rows": 835,
+      "test_rows": 209,
+      "test_size": 0.2,
+      "threshold": 10,
+      "evaluated_at": "2026-12-14T06:12:13.910577+00:00"
+    }
+  ],
+  "winner": {
+    "model_name": "Random Forest",
+    "path": "artifacts\\student_risk.joblib",
+    "train_rows": 835,
+    "test_rows": 209
+  }
+}

@@ -1,0 +1,29 @@
+# Python
+**/.venv/
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
+
+# Node
+**/node_modules/
+**/dist/
+**/.npm-cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Runtime outputs
+**/artifacts/*.tmp
+**/coverage/
+
+# Private/student-specific deliverables and redundant copies
+Final_Report/
+Reports/
+Source_Code/
+Student_Performance_Prediction_Final.zip
+
